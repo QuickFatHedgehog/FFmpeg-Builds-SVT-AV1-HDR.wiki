@@ -1,37 +1,37 @@
 # Latest Autobuilds
 
-[linux64-gpl-7.1](https://github.com/QuickFatHedgehog/FFmpeg-Builds-SVT-AV1-HDR/releases/download/autobuild-2026-03-08-22-51/ffmpeg-n7.1.3-43-g5a1f107b4c-linux64-gpl-7.1.tar.xz)
+[linux64-gpl-7.1](https://github.com/QuickFatHedgehog/FFmpeg-Builds-SVT-AV1-HDR/releases/download/autobuild-2026-03-09-22-57/ffmpeg-n7.1.3-43-g5a1f107b4c-linux64-gpl-7.1.tar.xz)
 
-[linux64-gpl-8.0](https://github.com/QuickFatHedgehog/FFmpeg-Builds-SVT-AV1-HDR/releases/download/autobuild-2026-03-08-22-51/ffmpeg-n8.0.1-76-gfa4ee7ab3c-linux64-gpl-8.0.tar.xz)
+[linux64-gpl-8.0](https://github.com/QuickFatHedgehog/FFmpeg-Builds-SVT-AV1-HDR/releases/download/autobuild-2026-03-09-22-57/ffmpeg-n8.0.1-76-gfa4ee7ab3c-linux64-gpl-8.0.tar.xz)
 
-[linux64-gpl-shared-7.1](https://github.com/QuickFatHedgehog/FFmpeg-Builds-SVT-AV1-HDR/releases/download/autobuild-2026-03-08-22-51/ffmpeg-n7.1.3-43-g5a1f107b4c-linux64-gpl-shared-7.1.tar.xz)
+[linux64-gpl-shared-7.1](https://github.com/QuickFatHedgehog/FFmpeg-Builds-SVT-AV1-HDR/releases/download/autobuild-2026-03-09-22-57/ffmpeg-n7.1.3-43-g5a1f107b4c-linux64-gpl-shared-7.1.tar.xz)
 
-[linux64-gpl-shared-8.0](https://github.com/QuickFatHedgehog/FFmpeg-Builds-SVT-AV1-HDR/releases/download/autobuild-2026-03-08-22-51/ffmpeg-n8.0.1-76-gfa4ee7ab3c-linux64-gpl-shared-8.0.tar.xz)
+[linux64-gpl-shared-8.0](https://github.com/QuickFatHedgehog/FFmpeg-Builds-SVT-AV1-HDR/releases/download/autobuild-2026-03-09-22-57/ffmpeg-n8.0.1-76-gfa4ee7ab3c-linux64-gpl-shared-8.0.tar.xz)
 
-[linux64-gpl-shared](https://github.com/QuickFatHedgehog/FFmpeg-Builds-SVT-AV1-HDR/releases/download/autobuild-2026-03-08-22-51/ffmpeg-N-123273-gc1263a3dd9-linux64-gpl-shared.tar.xz)
+[linux64-gpl-shared](https://github.com/QuickFatHedgehog/FFmpeg-Builds-SVT-AV1-HDR/releases/download/autobuild-2026-03-09-22-57/ffmpeg-N-123316-g125bb2e045-linux64-gpl-shared.tar.xz)
 
-[linux64-gpl](https://github.com/QuickFatHedgehog/FFmpeg-Builds-SVT-AV1-HDR/releases/download/autobuild-2026-03-08-22-51/ffmpeg-N-123273-gc1263a3dd9-linux64-gpl.tar.xz)
+[linux64-gpl](https://github.com/QuickFatHedgehog/FFmpeg-Builds-SVT-AV1-HDR/releases/download/autobuild-2026-03-09-22-57/ffmpeg-N-123316-g125bb2e045-linux64-gpl.tar.xz)
 
-[win64-gpl-7.1](https://github.com/QuickFatHedgehog/FFmpeg-Builds-SVT-AV1-HDR/releases/download/autobuild-2026-03-08-22-51/ffmpeg-n7.1.3-43-g5a1f107b4c-win64-gpl-7.1.zip)
+[win64-gpl-7.1](https://github.com/QuickFatHedgehog/FFmpeg-Builds-SVT-AV1-HDR/releases/download/autobuild-2026-03-09-22-57/ffmpeg-n7.1.3-43-g5a1f107b4c-win64-gpl-7.1.zip)
 
-[win64-gpl-8.0](https://github.com/QuickFatHedgehog/FFmpeg-Builds-SVT-AV1-HDR/releases/download/autobuild-2026-03-08-22-51/ffmpeg-n8.0.1-76-gfa4ee7ab3c-win64-gpl-8.0.zip)
+[win64-gpl-8.0](https://github.com/QuickFatHedgehog/FFmpeg-Builds-SVT-AV1-HDR/releases/download/autobuild-2026-03-09-22-57/ffmpeg-n8.0.1-76-gfa4ee7ab3c-win64-gpl-8.0.zip)
 
-[win64-gpl-shared-7.1](https://github.com/QuickFatHedgehog/FFmpeg-Builds-SVT-AV1-HDR/releases/download/autobuild-2026-03-08-22-51/ffmpeg-n7.1.3-43-g5a1f107b4c-win64-gpl-shared-7.1.zip)
+[win64-gpl-shared-7.1](https://github.com/QuickFatHedgehog/FFmpeg-Builds-SVT-AV1-HDR/releases/download/autobuild-2026-03-09-22-57/ffmpeg-n7.1.3-43-g5a1f107b4c-win64-gpl-shared-7.1.zip)
 
-[win64-gpl-shared-8.0](https://github.com/QuickFatHedgehog/FFmpeg-Builds-SVT-AV1-HDR/releases/download/autobuild-2026-03-08-22-51/ffmpeg-n8.0.1-76-gfa4ee7ab3c-win64-gpl-shared-8.0.zip)
+[win64-gpl-shared-8.0](https://github.com/QuickFatHedgehog/FFmpeg-Builds-SVT-AV1-HDR/releases/download/autobuild-2026-03-09-22-57/ffmpeg-n8.0.1-76-gfa4ee7ab3c-win64-gpl-shared-8.0.zip)
 
-[win64-gpl-shared](https://github.com/QuickFatHedgehog/FFmpeg-Builds-SVT-AV1-HDR/releases/download/autobuild-2026-03-08-22-51/ffmpeg-N-123273-gc1263a3dd9-win64-gpl-shared.zip)
+[win64-gpl-shared](https://github.com/QuickFatHedgehog/FFmpeg-Builds-SVT-AV1-HDR/releases/download/autobuild-2026-03-09-22-57/ffmpeg-N-123316-g125bb2e045-win64-gpl-shared.zip)
 
-[win64-gpl](https://github.com/QuickFatHedgehog/FFmpeg-Builds-SVT-AV1-HDR/releases/download/autobuild-2026-03-08-22-51/ffmpeg-N-123273-gc1263a3dd9-win64-gpl.zip)
+[win64-gpl](https://github.com/QuickFatHedgehog/FFmpeg-Builds-SVT-AV1-HDR/releases/download/autobuild-2026-03-09-22-57/ffmpeg-N-123316-g125bb2e045-win64-gpl.zip)
 
-[winarm64-gpl-7.1](https://github.com/QuickFatHedgehog/FFmpeg-Builds-SVT-AV1-HDR/releases/download/autobuild-2026-03-08-22-51/ffmpeg-n7.1.3-43-g5a1f107b4c-winarm64-gpl-7.1.zip)
+[winarm64-gpl-7.1](https://github.com/QuickFatHedgehog/FFmpeg-Builds-SVT-AV1-HDR/releases/download/autobuild-2026-03-09-22-57/ffmpeg-n7.1.3-43-g5a1f107b4c-winarm64-gpl-7.1.zip)
 
-[winarm64-gpl-8.0](https://github.com/QuickFatHedgehog/FFmpeg-Builds-SVT-AV1-HDR/releases/download/autobuild-2026-03-08-22-51/ffmpeg-n8.0.1-76-gfa4ee7ab3c-winarm64-gpl-8.0.zip)
+[winarm64-gpl-8.0](https://github.com/QuickFatHedgehog/FFmpeg-Builds-SVT-AV1-HDR/releases/download/autobuild-2026-03-09-22-57/ffmpeg-n8.0.1-76-gfa4ee7ab3c-winarm64-gpl-8.0.zip)
 
-[winarm64-gpl-shared-7.1](https://github.com/QuickFatHedgehog/FFmpeg-Builds-SVT-AV1-HDR/releases/download/autobuild-2026-03-08-22-51/ffmpeg-n7.1.3-43-g5a1f107b4c-winarm64-gpl-shared-7.1.zip)
+[winarm64-gpl-shared-7.1](https://github.com/QuickFatHedgehog/FFmpeg-Builds-SVT-AV1-HDR/releases/download/autobuild-2026-03-09-22-57/ffmpeg-n7.1.3-43-g5a1f107b4c-winarm64-gpl-shared-7.1.zip)
 
-[winarm64-gpl-shared-8.0](https://github.com/QuickFatHedgehog/FFmpeg-Builds-SVT-AV1-HDR/releases/download/autobuild-2026-03-08-22-51/ffmpeg-n8.0.1-76-gfa4ee7ab3c-winarm64-gpl-shared-8.0.zip)
+[winarm64-gpl-shared-8.0](https://github.com/QuickFatHedgehog/FFmpeg-Builds-SVT-AV1-HDR/releases/download/autobuild-2026-03-09-22-57/ffmpeg-n8.0.1-76-gfa4ee7ab3c-winarm64-gpl-shared-8.0.zip)
 
-[winarm64-gpl-shared](https://github.com/QuickFatHedgehog/FFmpeg-Builds-SVT-AV1-HDR/releases/download/autobuild-2026-03-08-22-51/ffmpeg-N-123273-gc1263a3dd9-winarm64-gpl-shared.zip)
+[winarm64-gpl-shared](https://github.com/QuickFatHedgehog/FFmpeg-Builds-SVT-AV1-HDR/releases/download/autobuild-2026-03-09-22-57/ffmpeg-N-123316-g125bb2e045-winarm64-gpl-shared.zip)
 
-[winarm64-gpl](https://github.com/QuickFatHedgehog/FFmpeg-Builds-SVT-AV1-HDR/releases/download/autobuild-2026-03-08-22-51/ffmpeg-N-123273-gc1263a3dd9-winarm64-gpl.zip)
+[winarm64-gpl](https://github.com/QuickFatHedgehog/FFmpeg-Builds-SVT-AV1-HDR/releases/download/autobuild-2026-03-09-22-57/ffmpeg-N-123316-g125bb2e045-winarm64-gpl.zip)
